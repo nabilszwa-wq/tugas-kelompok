@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenali Tangerang Selatan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">KENALI<span>TANGSEL.</span></div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kecamatan">Kecamatan</a></li>
+                <li><a href="#wisata">Wisata</a></li>
+                <li><a href="#kuliner">Kuliner</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">SELAMAT DATANG DI</p>
+            <h1>KOTA TANGERANG<br>SELATAN</h1>
+            <p>
+                Mengenal lebih dekat kota yang penuh potensi,
+                keberagaman, dan perkembangan.
+            </p>
+            <a href="#tentang" class="btn">Jelajahi Sekarang ↓</a>
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about section" id="tentang">
+        <div class="section-title">
+            <p>TENTANG KOTA</p>
+            <h2>Mengenal Tangerang Selatan</h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image"></div>
+
+            <div class="about-text">
+                <h3>Kota yang Terus Berkembang</h3>
+                <p>
+                    Tangerang Selatan atau yang sering disebut Tangsel
+                    merupakan salah satu kota yang berada di Provinsi Banten.
+                    Kota ini resmi berdiri pada tanggal 26 November 2008.
+                </p>
+                <p>
+                    Tangerang Selatan dikenal sebagai kawasan perkotaan
+                    yang berkembang pesat, dengan berbagai fasilitas
+                    pendidikan, pusat perbelanjaan, kawasan bisnis,
+                    serta tempat wisata.
+                </p>
+                <p>
+                    Selain perkembangan modernnya, Tangsel juga memiliki
+                    keberagaman budaya dan kehidupan masyarakat yang menarik.
+                </p>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>2008</h3>
+                <p>Tahun Berdiri</p>
+            </div>
+            <div class="stat-card">
+                <h3>7</h3>
+                <p>Kecamatan</p>
+            </div>
+            <div class="stat-card">
+                <h3>Banten</h3>
+                <p>Provinsi</p>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- KECAMATAN -->
+<section class="district section" id="kecamatan">
+    <div class="section-title">
+        <p>WILAYAH KOTA</p>
+        <h2>7 Kecamatan Tangerang Selatan</h2>
+        <span>Klik salah satu kecamatan untuk mengetahui informasinya.</span>
+    </div>
+
+    <div class="district-grid">
+
+        <div class="district-card" onclick="showDistrict('serpong')">
+            01
+            <h3>Serpong</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+        <div class="district-card" onclick="showDistrict('serpongutara')">
+            02
+            <h3>Serpong Utara</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+        <div class="district-card" onclick="showDistrict('ciputat')">
+            03
+            <h3>Ciputat</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+        <div class="district-card" onclick="showDistrict('ciputattimur')">
+            04
+            <h3>Ciputat Timur</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+        <div class="district-card" onclick="showDistrict('pamulang')">
+            05
+            <h3>Pamulang</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+        <div class="district-card" onclick="showDistrict('pondokaren')">
+            06
+            <h3>Pondok Aren</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+        <div class="district-card" onclick="showDistrict('setu')">
+            07
+            <h3>Setu</h3>
+            <p>Klik untuk selengkapnya →</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- POPUP INFORMASI -->
+<div class="modal" id="districtModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeDistrict()">×</button>
+        <span class="modal-label">INFORMASI KECAMATAN</span>
+        <h2 id="districtName"></h2>
+        <p id="districtDescription"></p>
+
+        <h3>Karakteristik Wilayah</h3>
+        <p id="districtCharacter"></p>
+
+        <h3>Tempat yang dikenal</h3>
+        <p id="districtPlaces"></p>
+    </div>
+</div>
+
+
+   
+<!-- WISATA -->
+<section class="tourism section" id="wisata">
+    <div class="section-title">
+        <p>JELAJAHI TANGSEL</p>
+        <h2>Wisata Tangerang Selatan</h2>
+        <span>Temukan berbagai tempat menarik di Tangerang Selatan.</span>
+    </div>
+
+    <div class="tourism-grid">
+
+        <div class="tourism-card" onclick="showTourism('taman1')">
+            <img src="https://i0.wp.com/abouttng.com/wp-content/uploads/2015/04/Taman-Kota-1-BSD.jpg?fit=500%2C375&ssl=1" alt="Taman Kota 1 BSD">
+            <div class="card-content">
+                <h3>Taman Kota 1 BSD</h3>
+                <p>Serpong</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('taman2')">
+            <img src="https://travelspromo.com/wp-content/uploads/2021/06/Area-Jaletreng-River-Park-Taman-Kota-2-BSD-e1622809710423.jpg" alt="Taman Kota 2 BSD">
+            <div class="card-content">
+                <h3>Taman Kota 2 BSD</h3>
+                <p>Serpong Utara</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('situ')">
+            <img src="https://i0.wp.com/abouttng.com/wp-content/uploads/2015/07/Situ-Gintung.jpg?fit=500%2C335&ssl=1" alt="Situ Gintung">
+            <div class="card-content">
+                <h3>Situ Gintung</h3>
+                <p>Ciputat Timur</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('ocean')">
+            <img src="https://cnc-magazine.oramiland.com/parenting/images/ocean-park-bsd.width-800.format-webp.webp" alt="Ocean Park">
+            <div class="card-content">
+                <h3>Ocean Park BSD</h3>
+                <p>Serpong</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('breeze')">
+            <img src="https://cms.sinarmasland.com/uploads/small_cover_5_scaled_d1ce47802c.jpg" alt="The Breeze BSD">
+            <div class="card-content">
+                <h3>The Breeze BSD</h3>
+                <p>Serpong</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('scientia')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPXUCfIenhGFicQ9RnUG3zbsgZyYU7Xm0rsCcTyJ039F44jzOh263uGd0&s=10" alt="Scientia Square Park">
+            <div class="card-content">
+                <h3>Scientia Square Park</h3>
+                <p>Gading Serpong</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('kandank')">
+            <img src="https://salsawisata.com/wp-content/uploads/2022/09/Kandank-Jurank-Doank.avif" alt="Kandank Jurank Doank">
+            <div class="card-content">
+                <h3>Kandank Jurank Doank</h3>
+                <p>Ciputat</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="tourism-card" onclick="showTourism('pulau')">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/05/6d/7e/saung-saung-situ-gintung.jpg?w=700&h=-1&s=1" alt="Pulau Situ Gintung">
+            <div class="card-content">
+                <h3>Taman Wisata Pulau Situ Gintung</h3>
+                <p>Ciputat Timur</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- POPUP WISATA -->
+<div class="modal" id="tourismModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeTourism()">×</button>
+        <span class="modal-label">WISATA TANGERANG SELATAN</span>
+        <h2 id="tourismName"></h2>
+        <p id="tourismDescription"></p>
+
+        <h3>Lokasi</h3>
+        <p id="tourismLocation"></p>
+
+        <h3>Daya Tarik</h3>
+        <p id="tourismAttraction"></p>
+    </div>
+</div>
+
+
+   
+<!-- KULINER -->
+<section class="culinary section" id="kuliner">
+    <div class="section-title">
+        <p>CITA RASA LOKAL</p>
+        <h2>Kuliner Tangerang Selatan</h2>
+        <span>Kenali beragam cita rasa kuliner di sekitar Tangerang Selatan.</span>
+    </div>
+
+    <div class="culinary-grid">
+
+        <div class="culinary-card" onclick="showFood('laksa')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFEcZJ4Nm5WWdVaF82zbG9VTQQnWP3MLOrJxalC9c6WdnI3n6-vnt8d1X4&s=10" alt="Laksa">
+            <div class="food-info">
+                <h3>Laksa Tangerang</h3>
+                <p>Kuliner khas Tangerang</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('sayurbesan')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnSqeUqSQGccR-neocsN_4glSjEJnAn6_8z8JF_-lsvjpbfXgAMJ9-LCt-&s=10" alt="Sayur Besan">
+            <div class="food-info">
+                <h3>Sayur Besan</h3>
+                <p>Kuliner tradisional Betawi</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('satebandeng')">
+            <img src="https://image.idntimes.com/post/20230825/whatsapp-image-2023-08-25-at-175152-ef74fb8fdc6e588abac689f6ea779549-72ad39d5dfc1fb3b8c90143b8808fc4d.jpeg" alt="Sate">
+            <div class="food-info">
+                <h3>Sate Bandeng</h3>
+                <p>Kuliner khas Banten</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('pecak')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2AG4tx5vFM6WC50QwkqAyrC77xSg9fjXNzbRlHUFDtqQyk5V6epOh1msS&s=10" alt="Pecak">
+            <div class="food-info">
+                <h3>Pecak Ikan</h3>
+                <p>Masakan khas Betawi</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('kerak')">
+            <img src="https://www.dapurkobe.co.id/wp-content/uploads/kerak-telor.jpg" alt="Kerak Telor">
+            <div class="food-info">
+                <h3>Kerak Telor</h3>
+                <p>Kuliner tradisional Betawi</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('geprek')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Ayam_geprek.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original" alt="Ayam Geprek">
+            <div class="food-info">
+                <h3>Ayam Geprek</h3>
+                <p>Kuliner populer</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('soto')">
+            <img src="https://assets.unileversolutions.com/recipes-v2/242832.jpg" alt="Soto">
+            <div class="food-info">
+                <h3>Soto Betawi</h3>
+                <p>Masakan khas Betawi</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+        <div class="culinary-card" onclick="showFood('nasiuduk')">
+            <img src="https://d9z08rm53j0ai.cloudfront.net/images/news/resep-nasi-uduk-rice-cooker/image.jpg" alt="Nasi Uduk">
+            <div class="food-info">
+                <h3>Nasi Uduk</h3>
+                <p>Kuliner populer Betawi</p>
+                <button>Selengkapnya →</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- POPUP KULINER -->
+<div class="modal" id="foodModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeFood()">×</button>
+        <span class="modal-label">KULINER TANGERANG SELATAN</span>
+        <h2 id="foodName"></h2>
+        <p id="foodDescription"></p>
+
+        <h3>Asal Kuliner</h3>
+        <p id="foodOrigin"></p>
+
+        <h3>Keunikan</h3>
+        <p id="foodUnique"></p>
+    </div>
+</div>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>KENALI TANGSEL.</h2>
+        <p>Mengenal kota, menghargai budaya, membangun masa depan.</p>
+        <p class="copyright">
+            © 2026 Kenali Tangerang Selatan | Website Informasi
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

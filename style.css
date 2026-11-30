@@ -1,0 +1,616 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8faf9;
+    color: #263b35;
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    background: white;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: #174c3b;
+}
+
+.logo span {
+    color: #e5a94b;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #263b35;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #d89c3d;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 10%;
+    background:
+        linear-gradient(90deg, rgba(12,43,32,0.9), rgba(12,43,32,0.3)),
+        url("https://statik.tempo.co/data/2021/04/15/id_1014598/1014598_720.jpg")
+        center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #eab85f;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-content > p:not(.subtitle) {
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #e5a94b;
+    color: #173c30;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* SECTION */
+.section {
+    padding: 100px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title p {
+    color: #d49a40;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin: 10px 0;
+    color: #174c3b;
+}
+
+.section-title span {
+    font-size: 14px;
+    color: #777;
+}
+
+/* ABOUT */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image {
+    min-height: 350px;
+    border-radius: 15px;
+    background: url("https://tangerangekspres.disway.id/upload/cb043d712457ce840430459d54d13226.jpg")
+    center/cover;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    margin-bottom: 18px;
+    color: #174c3b;
+}
+
+.about-text p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 55px;
+}
+
+.stat-card {
+    padding: 25px;
+    background: #174c3b;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat-card h3 {
+    font-size: 28px;
+    color: #eab85f;
+}
+
+.stat-card p {
+    font-size: 13px;
+}
+
+/* KECAMATAN */
+.district {
+    background: #edf3ef;
+}
+
+.district-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.district-card {
+    padding: 30px 20px;
+    background: white;
+    border-radius: 10px;
+    color: #d49a40;
+    font-weight: 700;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.district-card h3 {
+    color: #174c3b;
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+.district-card:hover {
+    transform: translateY(-7px);
+    background: #174c3b;
+}
+
+.district-card:hover h3 {
+    color: white;
+}
+
+/* WISATA */
+.tourism-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tourism-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.tourism-card:hover {
+    transform: translateY(-8px);
+}
+
+.tourism-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #174c3b;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.8;
+}
+
+/* KULINER */
+.culinary {
+    background: #edf3ef;
+}
+
+.culinary-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.culinary-content > div:first-child {
+    grid-column: span 3;
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+.culinary-content h3 {
+    color: #174c3b;
+    margin-bottom: 12px;
+}
+
+.culinary-content p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.culinary-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #123b2e;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h2 {
+    color: #eab85f;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d1ded7;
+}
+
+.copyright {
+    margin-top: 25px;
+    border-top: 1px solid #426253;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .district-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tourism-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .culinary-content {
+        grid-template-columns: 1fr;
+    }
+
+    .culinary-content > div:first-child {
+        grid-column: span 1;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+}
+
+
+/* KARTU KECAMATAN */
+.district-card {
+    cursor: pointer;
+    min-height: 145px;
+}
+
+.district-card p {
+    color: #888;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.district-card:hover p {
+    color: #eab85f;
+}
+
+/* POPUP MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 550px;
+    width: 100%;
+    position: relative;
+    animation: popup 0.3s ease;
+}
+
+.modal-label {
+    color: #d49a40;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.modal-content h2 {
+    color: #174c3b;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.modal-content h3 {
+    color: #174c3b;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.modal-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #555;
+}
+
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* WISATA */
+.tourism-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tourism-card {
+    cursor: pointer;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.tourism-card:hover {
+    transform: translateY(-8px);
+}
+
+.tourism-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.tourism-card .card-content {
+    padding: 20px;
+}
+
+.tourism-card h3 {
+    color: #174c3b;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.tourism-card p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.tourism-card button {
+    background: #174c3b;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tourism-card button:hover {
+    background: #d49a40;
+}
+
+@media (max-width: 900px) {
+    .tourism-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .tourism-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* KULINER */
+.culinary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.culinary-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.culinary-card:hover {
+    transform: translateY(-8px);
+}
+
+.culinary-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    color: #174c3b;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.food-info p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.food-info button {
+    background: #174c3b;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.food-info button:hover {
+    background: #d49a40;
+}
+
+@media (max-width: 900px) {
+    .culinary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .culinary-grid {
+        grid-template-columns: 1fr;
+    }
+}
